@@ -1,0 +1,12 @@
+    ul {
+            list-style-type: none;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo {
+            width: 50px;
+            height: auto;
+        }
